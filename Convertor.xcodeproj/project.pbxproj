@@ -1,0 +1,1445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3E4E1DBE2E9BDEDE004B5517 /* HTTPHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DBD2E9BDEDD004B5517 /* HTTPHeader.swift */; };
+		3E4E1DBF2E9BDEDE004B5517 /* HTTPHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DBD2E9BDEDD004B5517 /* HTTPHeader.swift */; };
+		3E4E1DC02E9BDEDE004B5517 /* HTTPHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DBD2E9BDEDD004B5517 /* HTTPHeader.swift */; };
+		3E4E1DC22E9BDEED004B5517 /* NetworkAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC12E9BDEEC004B5517 /* NetworkAPIError.swift */; };
+		3E4E1DC32E9BDEED004B5517 /* NetworkAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC12E9BDEEC004B5517 /* NetworkAPIError.swift */; };
+		3E4E1DC42E9BDEED004B5517 /* NetworkAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC12E9BDEEC004B5517 /* NetworkAPIError.swift */; };
+		3E4E1DC62E9BDEFD004B5517 /* NetworkAPIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC52E9BDEFC004B5517 /* NetworkAPIConfiguration.swift */; };
+		3E4E1DC72E9BDEFD004B5517 /* NetworkAPIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC52E9BDEFC004B5517 /* NetworkAPIConfiguration.swift */; };
+		3E4E1DC82E9BDEFD004B5517 /* NetworkAPIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC52E9BDEFC004B5517 /* NetworkAPIConfiguration.swift */; };
+		3E4E1DCA2E9BDF1D004B5517 /* GraphQLEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC92E9BDF17004B5517 /* GraphQLEndpoint.swift */; };
+		3E4E1DCB2E9BDF1D004B5517 /* GraphQLEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC92E9BDF17004B5517 /* GraphQLEndpoint.swift */; };
+		3E4E1DCC2E9BDF1D004B5517 /* GraphQLEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DC92E9BDF17004B5517 /* GraphQLEndpoint.swift */; };
+		3E4E1DCE2E9BDF4E004B5517 /* GraphQLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DCD2E9BDF4C004B5517 /* GraphQLService.swift */; };
+		3E4E1DCF2E9BDF4E004B5517 /* GraphQLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DCD2E9BDF4C004B5517 /* GraphQLService.swift */; };
+		3E4E1DD02E9BDF4E004B5517 /* GraphQLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DCD2E9BDF4C004B5517 /* GraphQLService.swift */; };
+		3E4E1DD72E9BDF77004B5517 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DD62E9BDF76004B5517 /* DIContainer.swift */; };
+		3E4E1DD82E9BDF77004B5517 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DD62E9BDF76004B5517 /* DIContainer.swift */; };
+		3E4E1DD92E9BDF77004B5517 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DD62E9BDF76004B5517 /* DIContainer.swift */; };
+		3E4E1DDB2E9BDF87004B5517 /* DISetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DDA2E9BDF82004B5517 /* DISetup.swift */; };
+		3E4E1DDC2E9BDF87004B5517 /* DISetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DDA2E9BDF82004B5517 /* DISetup.swift */; };
+		3E4E1DDD2E9BDF87004B5517 /* DISetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DDA2E9BDF82004B5517 /* DISetup.swift */; };
+		3E4E1DE12E9BDFD0004B5517 /* GetLoggedUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE02E9BDFCE004B5517 /* GetLoggedUser.swift */; };
+		3E4E1DE22E9BDFD0004B5517 /* GetLoggedUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE02E9BDFCE004B5517 /* GetLoggedUser.swift */; };
+		3E4E1DE32E9BDFD0004B5517 /* GetLoggedUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE02E9BDFCE004B5517 /* GetLoggedUser.swift */; };
+		3E4E1DE52E9BDFE9004B5517 /* Login.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE42E9BDFE3004B5517 /* Login.swift */; };
+		3E4E1DE62E9BDFE9004B5517 /* Login.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE42E9BDFE3004B5517 /* Login.swift */; };
+		3E4E1DE72E9BDFE9004B5517 /* Login.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE42E9BDFE3004B5517 /* Login.swift */; };
+		3E4E1DEA2E9BE031004B5517 /* LoginResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE92E9BE02B004B5517 /* LoginResponse.swift */; };
+		3E4E1DEB2E9BE031004B5517 /* LoginResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE92E9BE02B004B5517 /* LoginResponse.swift */; };
+		3E4E1DEC2E9BE031004B5517 /* LoginResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DE92E9BE02B004B5517 /* LoginResponse.swift */; };
+		3E4E1DEF2E9BE081004B5517 /* GetLoggedUserResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DEE2E9BE07A004B5517 /* GetLoggedUserResponse.swift */; };
+		3E4E1DF02E9BE081004B5517 /* GetLoggedUserResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DEE2E9BE07A004B5517 /* GetLoggedUserResponse.swift */; };
+		3E4E1DF12E9BE081004B5517 /* GetLoggedUserResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DEE2E9BE07A004B5517 /* GetLoggedUserResponse.swift */; };
+		3E4E1DF72E9BE270004B5517 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DF62E9BE26F004B5517 /* HTTPMethod.swift */; };
+		3E4E1DF82E9BE270004B5517 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DF62E9BE26F004B5517 /* HTTPMethod.swift */; };
+		3E4E1DF92E9BE270004B5517 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DF62E9BE26F004B5517 /* HTTPMethod.swift */; };
+		3E4E1DFB2E9BE3D0004B5517 /* GraphQLRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DFA2E9BE3CF004B5517 /* GraphQLRepository.swift */; };
+		3E4E1DFC2E9BE3D0004B5517 /* GraphQLRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DFA2E9BE3CF004B5517 /* GraphQLRepository.swift */; };
+		3E4E1DFD2E9BE3D0004B5517 /* GraphQLRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4E1DFA2E9BE3CF004B5517 /* GraphQLRepository.swift */; };
+		3E4E1E0A2E9BF761004B5517 /* test in Resources */ = {isa = PBXBuildFile; fileRef = 3E4E1E092E9BF75D004B5517 /* test */; };
+		3E87C6052E9C039200B4C944 /* ConvertorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6032E9C039200B4C944 /* ConvertorTests.swift */; };
+		3E87C6092E9C039400B4C944 /* ConvertorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6062E9C039400B4C944 /* ConvertorUITests.swift */; };
+		3E87C60A2E9C039400B4C944 /* ConvertorUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6072E9C039400B4C944 /* ConvertorUITestsLaunchTests.swift */; };
+		3E87C60D2E9C051000B4C944 /* ApolloNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C60C2E9C04E000B4C944 /* ApolloNetwork.swift */; };
+		3E87C60E2E9C051000B4C944 /* ApolloNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C60C2E9C04E000B4C944 /* ApolloNetwork.swift */; };
+		3E87C60F2E9C051000B4C944 /* ApolloNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C60C2E9C04E000B4C944 /* ApolloNetwork.swift */; };
+		3E87C6112E9C061500B4C944 /* Scope.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6102E9C060D00B4C944 /* Scope.swift */; };
+		3E87C6122E9C061500B4C944 /* Scope.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6102E9C060D00B4C944 /* Scope.swift */; };
+		3E87C6132E9C061500B4C944 /* Scope.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6102E9C060D00B4C944 /* Scope.swift */; };
+		3E87C6192E9C06EE00B4C944 /* DIContainerError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6182E9C06EE00B4C944 /* DIContainerError.swift */; };
+		3E87C61A2E9C06EE00B4C944 /* DIContainerError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6182E9C06EE00B4C944 /* DIContainerError.swift */; };
+		3E87C61B2E9C06EE00B4C944 /* DIContainerError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6182E9C06EE00B4C944 /* DIContainerError.swift */; };
+		3E87C6222E9C106800B4C944 /* GraphQLParsedError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6212E9C106700B4C944 /* GraphQLParsedError.swift */; };
+		3E87C6232E9C106800B4C944 /* GraphQLParsedError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6212E9C106700B4C944 /* GraphQLParsedError.swift */; };
+		3E87C6242E9C106800B4C944 /* GraphQLParsedError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6212E9C106700B4C944 /* GraphQLParsedError.swift */; };
+		3E87C6282E9CF38100B4C944 /* GraphQLWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6272E9CF37E00B4C944 /* GraphQLWrapper.swift */; };
+		3E87C6292E9CF38100B4C944 /* GraphQLWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6272E9CF37E00B4C944 /* GraphQLWrapper.swift */; };
+		3E87C62A2E9CF38100B4C944 /* GraphQLWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6272E9CF37E00B4C944 /* GraphQLWrapper.swift */; };
+		3E87C62D2E9CF53900B4C944 /* GraphQLFetching.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C62C2E9CF53800B4C944 /* GraphQLFetching.swift */; };
+		3E87C62E2E9CF53900B4C944 /* GraphQLFetching.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C62C2E9CF53800B4C944 /* GraphQLFetching.swift */; };
+		3E87C62F2E9CF53900B4C944 /* GraphQLFetching.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C62C2E9CF53800B4C944 /* GraphQLFetching.swift */; };
+		3E87C6312E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6302E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift */; };
+		3E87C6322E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6302E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift */; };
+		3E87C6332E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6302E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift */; };
+		3E87C6372E9CF77000B4C944 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6362E9CF76D00B4C944 /* User.swift */; };
+		3E87C6382E9CF77000B4C944 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6362E9CF76D00B4C944 /* User.swift */; };
+		3E87C6392E9CF77000B4C944 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6362E9CF76D00B4C944 /* User.swift */; };
+		3E87C63C2E9CF88B00B4C944 /* api.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C63B2E9CF88700B4C944 /* api.swift */; };
+		3E87C6422E9D228300B4C944 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6412E9D228000B4C944 /* AppRoute.swift */; };
+		3E87C6432E9D228300B4C944 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6412E9D228000B4C944 /* AppRoute.swift */; };
+		3E87C6442E9D228300B4C944 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6412E9D228000B4C944 /* AppRoute.swift */; };
+		3E87C6462E9D22EE00B4C944 /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6452E9D22E200B4C944 /* MainCoordinator.swift */; };
+		3E87C6472E9D22EE00B4C944 /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6452E9D22E200B4C944 /* MainCoordinator.swift */; };
+		3E87C6482E9D22EE00B4C944 /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6452E9D22E200B4C944 /* MainCoordinator.swift */; };
+		3E87C64B2E9D232A00B4C944 /* NavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C64A2E9D232A00B4C944 /* NavigationItem.swift */; };
+		3E87C64C2E9D232A00B4C944 /* NavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C64A2E9D232A00B4C944 /* NavigationItem.swift */; };
+		3E87C64D2E9D232A00B4C944 /* NavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C64A2E9D232A00B4C944 /* NavigationItem.swift */; };
+		3E87C64F2E9D237800B4C944 /* LoginRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C64E2E9D236E00B4C944 /* LoginRouter.swift */; };
+		3E87C6502E9D237800B4C944 /* LoginRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C64E2E9D236E00B4C944 /* LoginRouter.swift */; };
+		3E87C6512E9D237800B4C944 /* LoginRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C64E2E9D236E00B4C944 /* LoginRouter.swift */; };
+		3E87C6532E9D238300B4C944 /* MainRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6522E9D237F00B4C944 /* MainRouter.swift */; };
+		3E87C6542E9D238300B4C944 /* MainRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6522E9D237F00B4C944 /* MainRouter.swift */; };
+		3E87C6552E9D238300B4C944 /* MainRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6522E9D237F00B4C944 /* MainRouter.swift */; };
+		3E87C65F2E9D23F000B4C944 /* MainCoordinating.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C65E2E9D23E700B4C944 /* MainCoordinating.swift */; };
+		3E87C6602E9D23F000B4C944 /* MainCoordinating.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C65E2E9D23E700B4C944 /* MainCoordinating.swift */; };
+		3E87C6612E9D23F000B4C944 /* MainCoordinating.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C65E2E9D23E700B4C944 /* MainCoordinating.swift */; };
+		3E87C6632E9D2C8700B4C944 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6622E9D2C8300B4C944 /* RootView.swift */; };
+		3E87C6642E9D2C8700B4C944 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6622E9D2C8300B4C944 /* RootView.swift */; };
+		3E87C6652E9D2C8700B4C944 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C6622E9D2C8300B4C944 /* RootView.swift */; };
+		3E87C66D2E9D5BE100B4C944 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C66C2E9D5BE000B4C944 /* AppDependencies.swift */; };
+		3E87C66E2E9D5BE100B4C944 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C66C2E9D5BE000B4C944 /* AppDependencies.swift */; };
+		3E87C66F2E9D5BE100B4C944 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E87C66C2E9D5BE000B4C944 /* AppDependencies.swift */; };
+		3E9ABE922E9919C900184D3D /* Apollo in Frameworks */ = {isa = PBXBuildFile; productRef = 3E9ABE912E9919C900184D3D /* Apollo */; };
+		3E9ABE952E9919C900184D3D /* Apollo-Dynamic in Embed Frameworks */ = {isa = PBXBuildFile; productRef = 3E9ABE932E9919C900184D3D /* Apollo-Dynamic */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		3E9ABE972E9919C900184D3D /* ApolloAPI in Frameworks */ = {isa = PBXBuildFile; productRef = 3E9ABE962E9919C900184D3D /* ApolloAPI */; };
+		3E9ABE992E9919C900184D3D /* ApolloSQLite in Frameworks */ = {isa = PBXBuildFile; productRef = 3E9ABE982E9919C900184D3D /* ApolloSQLite */; };
+		3E9ABE9B2E9919C900184D3D /* ApolloTestSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 3E9ABE9A2E9919C900184D3D /* ApolloTestSupport */; };
+		3E9ABE9D2E9919C900184D3D /* ApolloWebSocket in Frameworks */ = {isa = PBXBuildFile; productRef = 3E9ABE9C2E9919C900184D3D /* ApolloWebSocket */; };
+		3EA695572E996123005D7E66 /* LoginMutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695432E996123005D7E66 /* LoginMutation.graphql.swift */; };
+		3EA695582E996123005D7E66 /* Query.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954E2E996123005D7E66 /* Query.graphql.swift */; };
+		3EA695592E996123005D7E66 /* SchemaMetadata.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695532E996123005D7E66 /* SchemaMetadata.graphql.swift */; };
+		3EA6955A2E996123005D7E66 /* LoginResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954C2E996123005D7E66 /* LoginResponse.graphql.swift */; };
+		3EA6955B2E996123005D7E66 /* GetLoggedUserQuery.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695462E996123005D7E66 /* GetLoggedUserQuery.graphql.swift */; };
+		3EA6955C2E996123005D7E66 /* ID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695492E996123005D7E66 /* ID.swift */; };
+		3EA6955D2E996123005D7E66 /* LoggedUserResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954B2E996123005D7E66 /* LoggedUserResponse.graphql.swift */; };
+		3EA6955E2E996123005D7E66 /* RegisterResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954F2E996123005D7E66 /* RegisterResponse.graphql.swift */; };
+		3EA6955F2E996123005D7E66 /* Mutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954D2E996123005D7E66 /* Mutation.graphql.swift */; };
+		3EA695602E996123005D7E66 /* UserDto.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695502E996123005D7E66 /* UserDto.graphql.swift */; };
+		3EA695612E996123005D7E66 /* SchemaConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695522E996123005D7E66 /* SchemaConfiguration.swift */; };
+		3EA695622E996123005D7E66 /* AppSchema.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695552E996123005D7E66 /* AppSchema.graphql.swift */; };
+		3EA695632E996123005D7E66 /* RegisterMutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695442E996123005D7E66 /* RegisterMutation.graphql.swift */; };
+		3EA695642E996123005D7E66 /* LoginMutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695432E996123005D7E66 /* LoginMutation.graphql.swift */; };
+		3EA695652E996123005D7E66 /* Query.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954E2E996123005D7E66 /* Query.graphql.swift */; };
+		3EA695662E996123005D7E66 /* SchemaMetadata.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695532E996123005D7E66 /* SchemaMetadata.graphql.swift */; };
+		3EA695672E996123005D7E66 /* LoginResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954C2E996123005D7E66 /* LoginResponse.graphql.swift */; };
+		3EA695682E996123005D7E66 /* GetLoggedUserQuery.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695462E996123005D7E66 /* GetLoggedUserQuery.graphql.swift */; };
+		3EA695692E996123005D7E66 /* ID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695492E996123005D7E66 /* ID.swift */; };
+		3EA6956A2E996123005D7E66 /* LoggedUserResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954B2E996123005D7E66 /* LoggedUserResponse.graphql.swift */; };
+		3EA6956B2E996123005D7E66 /* RegisterResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954F2E996123005D7E66 /* RegisterResponse.graphql.swift */; };
+		3EA6956C2E996123005D7E66 /* Mutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954D2E996123005D7E66 /* Mutation.graphql.swift */; };
+		3EA6956D2E996123005D7E66 /* UserDto.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695502E996123005D7E66 /* UserDto.graphql.swift */; };
+		3EA6956E2E996123005D7E66 /* SchemaConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695522E996123005D7E66 /* SchemaConfiguration.swift */; };
+		3EA6956F2E996123005D7E66 /* AppSchema.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695552E996123005D7E66 /* AppSchema.graphql.swift */; };
+		3EA695702E996123005D7E66 /* RegisterMutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695442E996123005D7E66 /* RegisterMutation.graphql.swift */; };
+		3EA695712E996123005D7E66 /* LoginMutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695432E996123005D7E66 /* LoginMutation.graphql.swift */; };
+		3EA695722E996123005D7E66 /* Query.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954E2E996123005D7E66 /* Query.graphql.swift */; };
+		3EA695732E996123005D7E66 /* SchemaMetadata.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695532E996123005D7E66 /* SchemaMetadata.graphql.swift */; };
+		3EA695742E996123005D7E66 /* LoginResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954C2E996123005D7E66 /* LoginResponse.graphql.swift */; };
+		3EA695752E996123005D7E66 /* GetLoggedUserQuery.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695462E996123005D7E66 /* GetLoggedUserQuery.graphql.swift */; };
+		3EA695762E996123005D7E66 /* ID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695492E996123005D7E66 /* ID.swift */; };
+		3EA695772E996123005D7E66 /* LoggedUserResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954B2E996123005D7E66 /* LoggedUserResponse.graphql.swift */; };
+		3EA695782E996123005D7E66 /* RegisterResponse.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954F2E996123005D7E66 /* RegisterResponse.graphql.swift */; };
+		3EA695792E996123005D7E66 /* Mutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA6954D2E996123005D7E66 /* Mutation.graphql.swift */; };
+		3EA6957A2E996123005D7E66 /* UserDto.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695502E996123005D7E66 /* UserDto.graphql.swift */; };
+		3EA6957B2E996123005D7E66 /* SchemaConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695522E996123005D7E66 /* SchemaConfiguration.swift */; };
+		3EA6957C2E996123005D7E66 /* AppSchema.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695552E996123005D7E66 /* AppSchema.graphql.swift */; };
+		3EA6957D2E996123005D7E66 /* RegisterMutation.graphql.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA695442E996123005D7E66 /* RegisterMutation.graphql.swift */; };
+		3ED155892E995102002FCB21 /* Register.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED155882E9950F4002FCB21 /* Register.graphql */; };
+		3ED1558A2E995102002FCB21 /* Register.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED155882E9950F4002FCB21 /* Register.graphql */; };
+		3ED1558B2E995102002FCB21 /* Register.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED155882E9950F4002FCB21 /* Register.graphql */; };
+		3ED3F97E2E992DE1006CEF57 /* Login.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F96E2E992DE1006CEF57 /* Login.graphql */; };
+		3ED3F97F2E992DE1006CEF57 /* schema.graphqls in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F9702E992DE1006CEF57 /* schema.graphqls */; };
+		3ED3F9802E992DE1006CEF57 /* GetLoggedUser.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F96D2E992DE1006CEF57 /* GetLoggedUser.graphql */; };
+		3ED3F9812E992DE1006CEF57 /* Login.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F96E2E992DE1006CEF57 /* Login.graphql */; };
+		3ED3F9822E992DE1006CEF57 /* schema.graphqls in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F9702E992DE1006CEF57 /* schema.graphqls */; };
+		3ED3F9832E992DE1006CEF57 /* GetLoggedUser.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F96D2E992DE1006CEF57 /* GetLoggedUser.graphql */; };
+		3ED3F98F2E992DE1006CEF57 /* Login.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F96E2E992DE1006CEF57 /* Login.graphql */; };
+		3ED3F9902E992DE1006CEF57 /* schema.graphqls in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F9702E992DE1006CEF57 /* schema.graphqls */; };
+		3ED3F9912E992DE1006CEF57 /* GetLoggedUser.graphql in Resources */ = {isa = PBXBuildFile; fileRef = 3ED3F96D2E992DE1006CEF57 /* GetLoggedUser.graphql */; };
+		3EEC96482E97B1B100381E97 /* ConvertorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96402E97B1B100381E97 /* ConvertorApp.swift */; };
+		3EEC96492E97B1B100381E97 /* CategoriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96422E97B1B100381E97 /* CategoriesView.swift */; };
+		3EEC964A2E97B1B100381E97 /* CategoriesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96432E97B1B100381E97 /* CategoriesViewModel.swift */; };
+		3EEC964B2E97B1B100381E97 /* GridItemModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96462E97B1B100381E97 /* GridItemModel.swift */; };
+		3EEC964C2E97B1B100381E97 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3EEC963E2E97B1B100381E97 /* Assets.xcassets */; };
+		3EEC96532E97B2A600381E97 /* CategoriesTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96522E97B2A500381E97 /* CategoriesTypes.swift */; };
+		3EEC96582E97CFD000381E97 /* AppColor+Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96572E97CFCF00381E97 /* AppColor+Color.swift */; };
+		3EEC965C2E97D02E00381E97 /* AppColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC965B2E97D02D00381E97 /* AppColor.swift */; };
+		3EEC96642E97D15D00381E97 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEC96632E97D15C00381E97 /* L10n.swift */; };
+		3EEC96692E97D29100381E97 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 3EEC96682E97D29100381E97 /* Localizable.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3E2443132E814E08000D4582 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3E2442FD2E814E07000D4582 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E2443042E814E07000D4582;
+			remoteInfo = Convertor;
+		};
+		3E24431D2E814E08000D4582 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3E2442FD2E814E07000D4582 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E2443042E814E07000D4582;
+			remoteInfo = Convertor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3E9ABE9E2E9919C900184D3D /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3E9ABE952E9919C900184D3D /* Apollo-Dynamic in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3E2443052E814E07000D4582 /* Convertor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Convertor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E2443122E814E08000D4582 /* ConvertorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConvertorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E24431C2E814E08000D4582 /* ConvertorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConvertorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E4E1DBD2E9BDEDD004B5517 /* HTTPHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPHeader.swift; sourceTree = "<group>"; };
+		3E4E1DC12E9BDEEC004B5517 /* NetworkAPIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkAPIError.swift; sourceTree = "<group>"; };
+		3E4E1DC52E9BDEFC004B5517 /* NetworkAPIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkAPIConfiguration.swift; sourceTree = "<group>"; };
+		3E4E1DC92E9BDF17004B5517 /* GraphQLEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLEndpoint.swift; sourceTree = "<group>"; };
+		3E4E1DCD2E9BDF4C004B5517 /* GraphQLService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLService.swift; sourceTree = "<group>"; };
+		3E4E1DD62E9BDF76004B5517 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		3E4E1DDA2E9BDF82004B5517 /* DISetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DISetup.swift; sourceTree = "<group>"; };
+		3E4E1DE02E9BDFCE004B5517 /* GetLoggedUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetLoggedUser.swift; sourceTree = "<group>"; };
+		3E4E1DE42E9BDFE3004B5517 /* Login.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Login.swift; sourceTree = "<group>"; };
+		3E4E1DE92E9BE02B004B5517 /* LoginResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginResponse.swift; sourceTree = "<group>"; };
+		3E4E1DEE2E9BE07A004B5517 /* GetLoggedUserResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetLoggedUserResponse.swift; sourceTree = "<group>"; };
+		3E4E1DF62E9BE26F004B5517 /* HTTPMethod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPMethod.swift; sourceTree = "<group>"; };
+		3E4E1DFA2E9BE3CF004B5517 /* GraphQLRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLRepository.swift; sourceTree = "<group>"; };
+		3E4E1E092E9BF75D004B5517 /* test */ = {isa = PBXFileReference; lastKnownFileType = text; path = test; sourceTree = "<group>"; };
+		3E87C6032E9C039200B4C944 /* ConvertorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertorTests.swift; sourceTree = "<group>"; };
+		3E87C6062E9C039400B4C944 /* ConvertorUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertorUITests.swift; sourceTree = "<group>"; };
+		3E87C6072E9C039400B4C944 /* ConvertorUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertorUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		3E87C60C2E9C04E000B4C944 /* ApolloNetwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApolloNetwork.swift; sourceTree = "<group>"; };
+		3E87C6102E9C060D00B4C944 /* Scope.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scope.swift; sourceTree = "<group>"; };
+		3E87C6182E9C06EE00B4C944 /* DIContainerError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainerError.swift; sourceTree = "<group>"; };
+		3E87C6212E9C106700B4C944 /* GraphQLParsedError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLParsedError.swift; sourceTree = "<group>"; };
+		3E87C6272E9CF37E00B4C944 /* GraphQLWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLWrapper.swift; sourceTree = "<group>"; };
+		3E87C62C2E9CF53800B4C944 /* GraphQLFetching.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLFetching.swift; sourceTree = "<group>"; };
+		3E87C6302E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLRepositoryProtocol.swift; sourceTree = "<group>"; };
+		3E87C6362E9CF76D00B4C944 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		3E87C63B2E9CF88700B4C944 /* api.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = api.swift; sourceTree = "<group>"; };
+		3E87C6412E9D228000B4C944 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		3E87C6452E9D22E200B4C944 /* MainCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCoordinator.swift; sourceTree = "<group>"; };
+		3E87C64A2E9D232A00B4C944 /* NavigationItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationItem.swift; sourceTree = "<group>"; };
+		3E87C64E2E9D236E00B4C944 /* LoginRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginRouter.swift; sourceTree = "<group>"; };
+		3E87C6522E9D237F00B4C944 /* MainRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainRouter.swift; sourceTree = "<group>"; };
+		3E87C65E2E9D23E700B4C944 /* MainCoordinating.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCoordinating.swift; sourceTree = "<group>"; };
+		3E87C6622E9D2C8300B4C944 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		3E87C66C2E9D5BE000B4C944 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		3EA695432E996123005D7E66 /* LoginMutation.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginMutation.graphql.swift; sourceTree = "<group>"; };
+		3EA695442E996123005D7E66 /* RegisterMutation.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterMutation.graphql.swift; sourceTree = "<group>"; };
+		3EA695462E996123005D7E66 /* GetLoggedUserQuery.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetLoggedUserQuery.graphql.swift; sourceTree = "<group>"; };
+		3EA695492E996123005D7E66 /* ID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ID.swift; sourceTree = "<group>"; };
+		3EA6954B2E996123005D7E66 /* LoggedUserResponse.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedUserResponse.graphql.swift; sourceTree = "<group>"; };
+		3EA6954C2E996123005D7E66 /* LoginResponse.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginResponse.graphql.swift; sourceTree = "<group>"; };
+		3EA6954D2E996123005D7E66 /* Mutation.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mutation.graphql.swift; sourceTree = "<group>"; };
+		3EA6954E2E996123005D7E66 /* Query.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Query.graphql.swift; sourceTree = "<group>"; };
+		3EA6954F2E996123005D7E66 /* RegisterResponse.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterResponse.graphql.swift; sourceTree = "<group>"; };
+		3EA695502E996123005D7E66 /* UserDto.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDto.graphql.swift; sourceTree = "<group>"; };
+		3EA695522E996123005D7E66 /* SchemaConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchemaConfiguration.swift; sourceTree = "<group>"; };
+		3EA695532E996123005D7E66 /* SchemaMetadata.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchemaMetadata.graphql.swift; sourceTree = "<group>"; };
+		3EA695552E996123005D7E66 /* AppSchema.graphql.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSchema.graphql.swift; sourceTree = "<group>"; };
+		3ED155882E9950F4002FCB21 /* Register.graphql */ = {isa = PBXFileReference; lastKnownFileType = text; path = Register.graphql; sourceTree = "<group>"; };
+		3ED3F96D2E992DE1006CEF57 /* GetLoggedUser.graphql */ = {isa = PBXFileReference; lastKnownFileType = text; path = GetLoggedUser.graphql; sourceTree = "<group>"; };
+		3ED3F96E2E992DE1006CEF57 /* Login.graphql */ = {isa = PBXFileReference; lastKnownFileType = text; path = Login.graphql; sourceTree = "<group>"; };
+		3ED3F9702E992DE1006CEF57 /* schema.graphqls */ = {isa = PBXFileReference; lastKnownFileType = text; path = schema.graphqls; sourceTree = "<group>"; };
+		3EEC963E2E97B1B100381E97 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3EEC96402E97B1B100381E97 /* ConvertorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertorApp.swift; sourceTree = "<group>"; };
+		3EEC96422E97B1B100381E97 /* CategoriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesView.swift; sourceTree = "<group>"; };
+		3EEC96432E97B1B100381E97 /* CategoriesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesViewModel.swift; sourceTree = "<group>"; };
+		3EEC96462E97B1B100381E97 /* GridItemModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridItemModel.swift; sourceTree = "<group>"; };
+		3EEC96522E97B2A500381E97 /* CategoriesTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesTypes.swift; sourceTree = "<group>"; };
+		3EEC96572E97CFCF00381E97 /* AppColor+Color.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppColor+Color.swift"; sourceTree = "<group>"; };
+		3EEC965B2E97D02D00381E97 /* AppColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColor.swift; sourceTree = "<group>"; };
+		3EEC96632E97D15C00381E97 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		3EEC96672E97D29100381E97 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3EEC966A2E97D2EA00381E97 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/Localizable.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3E2443022E814E07000D4582 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E9ABE972E9919C900184D3D /* ApolloAPI in Frameworks */,
+				3E9ABE9D2E9919C900184D3D /* ApolloWebSocket in Frameworks */,
+				3E9ABE9B2E9919C900184D3D /* ApolloTestSupport in Frameworks */,
+				3E9ABE992E9919C900184D3D /* ApolloSQLite in Frameworks */,
+				3E9ABE922E9919C900184D3D /* Apollo in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E24430F2E814E08000D4582 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E2443192E814E08000D4582 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3E2442FC2E814E07000D4582 = {
+			isa = PBXGroup;
+			children = (
+				3E4E1E092E9BF75D004B5517 /* test */,
+				3EEC96472E97B1B100381E97 /* Convertor */,
+				3E87C6042E9C039200B4C944 /* ConvertorTests */,
+				3E87C6082E9C039400B4C944 /* ConvertorUITests */,
+				3E9ABE902E9919C900184D3D /* Frameworks */,
+				3E2443062E814E07000D4582 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3E2443062E814E07000D4582 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3E2443052E814E07000D4582 /* Convertor.app */,
+				3E2443122E814E08000D4582 /* ConvertorTests.xctest */,
+				3E24431C2E814E08000D4582 /* ConvertorUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3E4E1DBB2E9BDEBD004B5517 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C63E2E9D224F00B4C944 /* Navigation */,
+				3E87C63A2E9CF83700B4C944 /* NetworkLayer */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3E4E1DBC2E9BDEC6004B5517 /* URLSession */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6252E9CF33400B4C944 /* Networking */,
+				3E87C6262E9CF35200B4C944 /* GraphQL */,
+				3E87C62B2E9CF46100B4C944 /* Protocols */,
+				3E87C6342E9CF6F000B4C944 /* Models */,
+				3E4E1DDF2E9BDFC7004B5517 /* Queries */,
+				3E4E1DDE2E9BDFB3004B5517 /* Mutations */,
+			);
+			path = URLSession;
+			sourceTree = "<group>";
+		};
+		3E4E1DD52E9BDF6A004B5517 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6102E9C060D00B4C944 /* Scope.swift */,
+				3E4E1DDA2E9BDF82004B5517 /* DISetup.swift */,
+				3E87C66C2E9D5BE000B4C944 /* AppDependencies.swift */,
+				3E4E1DD62E9BDF76004B5517 /* DIContainer.swift */,
+				3E87C6182E9C06EE00B4C944 /* DIContainerError.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		3E4E1DDE2E9BDFB3004B5517 /* Mutations */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DE82E9BE01F004B5517 /* Login */,
+			);
+			path = Mutations;
+			sourceTree = "<group>";
+		};
+		3E4E1DDF2E9BDFC7004B5517 /* Queries */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6352E9CF70500B4C944 /* GetLoggedUser */,
+			);
+			path = Queries;
+			sourceTree = "<group>";
+		};
+		3E4E1DE82E9BE01F004B5517 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DE42E9BDFE3004B5517 /* Login.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		3E87C6042E9C039200B4C944 /* ConvertorTests */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6032E9C039200B4C944 /* ConvertorTests.swift */,
+			);
+			path = ConvertorTests;
+			sourceTree = "<group>";
+		};
+		3E87C6082E9C039400B4C944 /* ConvertorUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6062E9C039400B4C944 /* ConvertorUITests.swift */,
+				3E87C6072E9C039400B4C944 /* ConvertorUITestsLaunchTests.swift */,
+			);
+			path = ConvertorUITests;
+			sourceTree = "<group>";
+		};
+		3E87C60B2E9C04BF00B4C944 /* Apollo */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C60C2E9C04E000B4C944 /* ApolloNetwork.swift */,
+				3EA695562E996123005D7E66 /* AppSchema */,
+				3ED3F9722E992DE1006CEF57 /* GraphQL */,
+			);
+			path = Apollo;
+			sourceTree = "<group>";
+		};
+		3E87C6252E9CF33400B4C944 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DF62E9BE26F004B5517 /* HTTPMethod.swift */,
+				3E4E1DBD2E9BDEDD004B5517 /* HTTPHeader.swift */,
+				3E4E1DC52E9BDEFC004B5517 /* NetworkAPIConfiguration.swift */,
+				3E4E1DC12E9BDEEC004B5517 /* NetworkAPIError.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		3E87C6262E9CF35200B4C944 /* GraphQL */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6212E9C106700B4C944 /* GraphQLParsedError.swift */,
+				3E87C6272E9CF37E00B4C944 /* GraphQLWrapper.swift */,
+				3E4E1DCD2E9BDF4C004B5517 /* GraphQLService.swift */,
+				3E4E1DFA2E9BE3CF004B5517 /* GraphQLRepository.swift */,
+			);
+			path = GraphQL;
+			sourceTree = "<group>";
+		};
+		3E87C62B2E9CF46100B4C944 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DC92E9BDF17004B5517 /* GraphQLEndpoint.swift */,
+				3E87C62C2E9CF53800B4C944 /* GraphQLFetching.swift */,
+				3E87C6302E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		3E87C6342E9CF6F000B4C944 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6362E9CF76D00B4C944 /* User.swift */,
+				3E4E1DE92E9BE02B004B5517 /* LoginResponse.swift */,
+				3E4E1DEE2E9BE07A004B5517 /* GetLoggedUserResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3E87C6352E9CF70500B4C944 /* GetLoggedUser */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DE02E9BDFCE004B5517 /* GetLoggedUser.swift */,
+			);
+			path = GetLoggedUser;
+			sourceTree = "<group>";
+		};
+		3E87C63A2E9CF83700B4C944 /* NetworkLayer */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DBC2E9BDEC6004B5517 /* URLSession */,
+				3E87C60B2E9C04BF00B4C944 /* Apollo */,
+			);
+			path = NetworkLayer;
+			sourceTree = "<group>";
+		};
+		3E87C63E2E9D224F00B4C944 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C63F2E9D226400B4C944 /* Coordinator */,
+				3E87C6402E9D227200B4C944 /* Routing */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		3E87C63F2E9D226400B4C944 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6622E9D2C8300B4C944 /* RootView.swift */,
+				3E87C6452E9D22E200B4C944 /* MainCoordinator.swift */,
+				3E87C65E2E9D23E700B4C944 /* MainCoordinating.swift */,
+				3E87C64A2E9D232A00B4C944 /* NavigationItem.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		3E87C6402E9D227200B4C944 /* Routing */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C6412E9D228000B4C944 /* AppRoute.swift */,
+				3E87C64E2E9D236E00B4C944 /* LoginRouter.swift */,
+				3E87C6522E9D237F00B4C944 /* MainRouter.swift */,
+			);
+			path = Routing;
+			sourceTree = "<group>";
+		};
+		3E9ABE902E9919C900184D3D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3EA695452E996123005D7E66 /* Mutations */ = {
+			isa = PBXGroup;
+			children = (
+				3EA695432E996123005D7E66 /* LoginMutation.graphql.swift */,
+				3EA695442E996123005D7E66 /* RegisterMutation.graphql.swift */,
+			);
+			path = Mutations;
+			sourceTree = "<group>";
+		};
+		3EA695472E996123005D7E66 /* Queries */ = {
+			isa = PBXGroup;
+			children = (
+				3EA695462E996123005D7E66 /* GetLoggedUserQuery.graphql.swift */,
+			);
+			path = Queries;
+			sourceTree = "<group>";
+		};
+		3EA695482E996123005D7E66 /* Operations */ = {
+			isa = PBXGroup;
+			children = (
+				3EA695452E996123005D7E66 /* Mutations */,
+				3EA695472E996123005D7E66 /* Queries */,
+			);
+			path = Operations;
+			sourceTree = "<group>";
+		};
+		3EA6954A2E996123005D7E66 /* CustomScalars */ = {
+			isa = PBXGroup;
+			children = (
+				3EA695492E996123005D7E66 /* ID.swift */,
+			);
+			path = CustomScalars;
+			sourceTree = "<group>";
+		};
+		3EA695512E996123005D7E66 /* Objects */ = {
+			isa = PBXGroup;
+			children = (
+				3EA6954B2E996123005D7E66 /* LoggedUserResponse.graphql.swift */,
+				3EA6954C2E996123005D7E66 /* LoginResponse.graphql.swift */,
+				3EA6954D2E996123005D7E66 /* Mutation.graphql.swift */,
+				3EA6954E2E996123005D7E66 /* Query.graphql.swift */,
+				3EA6954F2E996123005D7E66 /* RegisterResponse.graphql.swift */,
+				3EA695502E996123005D7E66 /* UserDto.graphql.swift */,
+			);
+			path = Objects;
+			sourceTree = "<group>";
+		};
+		3EA695542E996123005D7E66 /* Schema */ = {
+			isa = PBXGroup;
+			children = (
+				3EA6954A2E996123005D7E66 /* CustomScalars */,
+				3EA695512E996123005D7E66 /* Objects */,
+				3EA695522E996123005D7E66 /* SchemaConfiguration.swift */,
+				3EA695532E996123005D7E66 /* SchemaMetadata.graphql.swift */,
+			);
+			path = Schema;
+			sourceTree = "<group>";
+		};
+		3EA695562E996123005D7E66 /* AppSchema */ = {
+			isa = PBXGroup;
+			children = (
+				3EA695482E996123005D7E66 /* Operations */,
+				3EA695542E996123005D7E66 /* Schema */,
+				3EA695552E996123005D7E66 /* AppSchema.graphql.swift */,
+			);
+			path = AppSchema;
+			sourceTree = "<group>";
+		};
+		3ED3F96F2E992DE1006CEF57 /* Operations */ = {
+			isa = PBXGroup;
+			children = (
+				3ED155882E9950F4002FCB21 /* Register.graphql */,
+				3ED3F96E2E992DE1006CEF57 /* Login.graphql */,
+				3ED3F96D2E992DE1006CEF57 /* GetLoggedUser.graphql */,
+			);
+			path = Operations;
+			sourceTree = "<group>";
+		};
+		3ED3F9712E992DE1006CEF57 /* Schema */ = {
+			isa = PBXGroup;
+			children = (
+				3ED3F9702E992DE1006CEF57 /* schema.graphqls */,
+			);
+			path = Schema;
+			sourceTree = "<group>";
+		};
+		3ED3F9722E992DE1006CEF57 /* GraphQL */ = {
+			isa = PBXGroup;
+			children = (
+				3ED3F96F2E992DE1006CEF57 /* Operations */,
+				3ED3F9712E992DE1006CEF57 /* Schema */,
+			);
+			path = GraphQL;
+			sourceTree = "<group>";
+		};
+		3EEC963F2E97B1B100381E97 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC963E2E97B1B100381E97 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3EEC96412E97B1B100381E97 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96402E97B1B100381E97 /* ConvertorApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3EEC96442E97B1B100381E97 /* Categories */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC964E2E97B20B00381E97 /* Views */,
+				3EEC964F2E97B21400381E97 /* ViewModels */,
+				3EEC96502E97B21A00381E97 /* Models */,
+				3EEC96512E97B23300381E97 /* Types */,
+			);
+			path = Categories;
+			sourceTree = "<group>";
+		};
+		3EEC96452E97B1B100381E97 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3E87C63B2E9CF88700B4C944 /* api.swift */,
+				3EEC96442E97B1B100381E97 /* Categories */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3EEC96472E97B1B100381E97 /* Convertor */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96412E97B1B100381E97 /* App */,
+				3E4E1DBB2E9BDEBD004B5517 /* Core */,
+				3EEC96452E97B1B100381E97 /* Features */,
+				3EEC96542E97CF8200381E97 /* Shared */,
+			);
+			path = Convertor;
+			sourceTree = "<group>";
+		};
+		3EEC964E2E97B20B00381E97 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96422E97B1B100381E97 /* CategoriesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3EEC964F2E97B21400381E97 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96432E97B1B100381E97 /* CategoriesViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3EEC96502E97B21A00381E97 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96462E97B1B100381E97 /* GridItemModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3EEC96512E97B23300381E97 /* Types */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96522E97B2A500381E97 /* CategoriesTypes.swift */,
+			);
+			path = Types;
+			sourceTree = "<group>";
+		};
+		3EEC96542E97CF8200381E97 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				3E4E1DD52E9BDF6A004B5517 /* DI */,
+				3EEC96592E97D01800381E97 /* DesignSystem */,
+				3EEC96552E97CFB600381E97 /* Extensions */,
+				3EEC96752E97D58C00381E97 /* Localization */,
+				3EEC963F2E97B1B100381E97 /* Resources */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		3EEC96552E97CFB600381E97 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		3EEC96592E97D01800381E97 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC965A2E97D01C00381E97 /* Colors */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		3EEC965A2E97D01C00381E97 /* Colors */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC965B2E97D02D00381E97 /* AppColor.swift */,
+				3EEC96572E97CFCF00381E97 /* AppColor+Color.swift */,
+			);
+			path = Colors;
+			sourceTree = "<group>";
+		};
+		3EEC96752E97D58C00381E97 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				3EEC96632E97D15C00381E97 /* L10n.swift */,
+				3EEC96682E97D29100381E97 /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3E2443042E814E07000D4582 /* Convertor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E2443262E814E08000D4582 /* Build configuration list for PBXNativeTarget "Convertor" */;
+			buildPhases = (
+				3E2443012E814E07000D4582 /* Sources */,
+				3E2443022E814E07000D4582 /* Frameworks */,
+				3E2443032E814E07000D4582 /* Resources */,
+				3E9ABE9E2E9919C900184D3D /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Convertor;
+			packageProductDependencies = (
+				3E9ABE912E9919C900184D3D /* Apollo */,
+				3E9ABE932E9919C900184D3D /* Apollo-Dynamic */,
+				3E9ABE962E9919C900184D3D /* ApolloAPI */,
+				3E9ABE982E9919C900184D3D /* ApolloSQLite */,
+				3E9ABE9A2E9919C900184D3D /* ApolloTestSupport */,
+				3E9ABE9C2E9919C900184D3D /* ApolloWebSocket */,
+			);
+			productName = Convertor;
+			productReference = 3E2443052E814E07000D4582 /* Convertor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3E2443112E814E08000D4582 /* ConvertorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E2443292E814E08000D4582 /* Build configuration list for PBXNativeTarget "ConvertorTests" */;
+			buildPhases = (
+				3E24430E2E814E08000D4582 /* Sources */,
+				3E24430F2E814E08000D4582 /* Frameworks */,
+				3E2443102E814E08000D4582 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E2443142E814E08000D4582 /* PBXTargetDependency */,
+			);
+			name = ConvertorTests;
+			packageProductDependencies = (
+			);
+			productName = ConvertorTests;
+			productReference = 3E2443122E814E08000D4582 /* ConvertorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3E24431B2E814E08000D4582 /* ConvertorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E24432C2E814E08000D4582 /* Build configuration list for PBXNativeTarget "ConvertorUITests" */;
+			buildPhases = (
+				3E2443182E814E08000D4582 /* Sources */,
+				3E2443192E814E08000D4582 /* Frameworks */,
+				3E24431A2E814E08000D4582 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E24431E2E814E08000D4582 /* PBXTargetDependency */,
+			);
+			name = ConvertorUITests;
+			packageProductDependencies = (
+			);
+			productName = ConvertorUITests;
+			productReference = 3E24431C2E814E08000D4582 /* ConvertorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3E2442FD2E814E07000D4582 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					3E2443042E814E07000D4582 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					3E2443112E814E08000D4582 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 3E2443042E814E07000D4582;
+					};
+					3E24431B2E814E08000D4582 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 3E2443042E814E07000D4582;
+					};
+				};
+			};
+			buildConfigurationList = 3E2443002E814E07000D4582 /* Build configuration list for PBXProject "Convertor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				nl,
+			);
+			mainGroup = 3E2442FC2E814E07000D4582;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3E2443062E814E07000D4582 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3E2443042E814E07000D4582 /* Convertor */,
+				3E2443112E814E08000D4582 /* ConvertorTests */,
+				3E24431B2E814E08000D4582 /* ConvertorUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3E2443032E814E07000D4582 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EEC964C2E97B1B100381E97 /* Assets.xcassets in Resources */,
+				3ED3F98F2E992DE1006CEF57 /* Login.graphql in Resources */,
+				3ED3F9902E992DE1006CEF57 /* schema.graphqls in Resources */,
+				3ED3F9912E992DE1006CEF57 /* GetLoggedUser.graphql in Resources */,
+				3ED1558A2E995102002FCB21 /* Register.graphql in Resources */,
+				3EEC96692E97D29100381E97 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E2443102E814E08000D4582 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3ED3F9812E992DE1006CEF57 /* Login.graphql in Resources */,
+				3E4E1E0A2E9BF761004B5517 /* test in Resources */,
+				3ED3F9822E992DE1006CEF57 /* schema.graphqls in Resources */,
+				3ED1558B2E995102002FCB21 /* Register.graphql in Resources */,
+				3ED3F9832E992DE1006CEF57 /* GetLoggedUser.graphql in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E24431A2E814E08000D4582 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3ED3F97E2E992DE1006CEF57 /* Login.graphql in Resources */,
+				3ED3F97F2E992DE1006CEF57 /* schema.graphqls in Resources */,
+				3ED155892E995102002FCB21 /* Register.graphql in Resources */,
+				3ED3F9802E992DE1006CEF57 /* GetLoggedUser.graphql in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E2443012E814E07000D4582 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E87C6322E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift in Sources */,
+				3EEC96482E97B1B100381E97 /* ConvertorApp.swift in Sources */,
+				3EEC96492E97B1B100381E97 /* CategoriesView.swift in Sources */,
+				3EEC96642E97D15D00381E97 /* L10n.swift in Sources */,
+				3E87C6242E9C106800B4C944 /* GraphQLParsedError.swift in Sources */,
+				3E4E1DE12E9BDFD0004B5517 /* GetLoggedUser.swift in Sources */,
+				3EEC964A2E97B1B100381E97 /* CategoriesViewModel.swift in Sources */,
+				3E4E1DE72E9BDFE9004B5517 /* Login.swift in Sources */,
+				3EEC965C2E97D02E00381E97 /* AppColor.swift in Sources */,
+				3EA695572E996123005D7E66 /* LoginMutation.graphql.swift in Sources */,
+				3EA695582E996123005D7E66 /* Query.graphql.swift in Sources */,
+				3E87C6482E9D22EE00B4C944 /* MainCoordinator.swift in Sources */,
+				3EA695592E996123005D7E66 /* SchemaMetadata.graphql.swift in Sources */,
+				3E4E1DBF2E9BDEDE004B5517 /* HTTPHeader.swift in Sources */,
+				3E87C6652E9D2C8700B4C944 /* RootView.swift in Sources */,
+				3E87C60E2E9C051000B4C944 /* ApolloNetwork.swift in Sources */,
+				3E87C6552E9D238300B4C944 /* MainRouter.swift in Sources */,
+				3E4E1DFB2E9BE3D0004B5517 /* GraphQLRepository.swift in Sources */,
+				3E87C6292E9CF38100B4C944 /* GraphQLWrapper.swift in Sources */,
+				3E4E1DCB2E9BDF1D004B5517 /* GraphQLEndpoint.swift in Sources */,
+				3E4E1DF72E9BE270004B5517 /* HTTPMethod.swift in Sources */,
+				3EA6955A2E996123005D7E66 /* LoginResponse.graphql.swift in Sources */,
+				3E87C6112E9C061500B4C944 /* Scope.swift in Sources */,
+				3EA6955B2E996123005D7E66 /* GetLoggedUserQuery.graphql.swift in Sources */,
+				3EA6955C2E996123005D7E66 /* ID.swift in Sources */,
+				3EA6955D2E996123005D7E66 /* LoggedUserResponse.graphql.swift in Sources */,
+				3EA6955E2E996123005D7E66 /* RegisterResponse.graphql.swift in Sources */,
+				3E87C62E2E9CF53900B4C944 /* GraphQLFetching.swift in Sources */,
+				3E87C6192E9C06EE00B4C944 /* DIContainerError.swift in Sources */,
+				3EA6955F2E996123005D7E66 /* Mutation.graphql.swift in Sources */,
+				3E87C6602E9D23F000B4C944 /* MainCoordinating.swift in Sources */,
+				3EA695602E996123005D7E66 /* UserDto.graphql.swift in Sources */,
+				3EA695612E996123005D7E66 /* SchemaConfiguration.swift in Sources */,
+				3E87C64B2E9D232A00B4C944 /* NavigationItem.swift in Sources */,
+				3EA695622E996123005D7E66 /* AppSchema.graphql.swift in Sources */,
+				3E4E1DD02E9BDF4E004B5517 /* GraphQLService.swift in Sources */,
+				3E4E1DF12E9BE081004B5517 /* GetLoggedUserResponse.swift in Sources */,
+				3E87C6392E9CF77000B4C944 /* User.swift in Sources */,
+				3EA695632E996123005D7E66 /* RegisterMutation.graphql.swift in Sources */,
+				3EEC964B2E97B1B100381E97 /* GridItemModel.swift in Sources */,
+				3E4E1DDC2E9BDF87004B5517 /* DISetup.swift in Sources */,
+				3E4E1DC72E9BDEFD004B5517 /* NetworkAPIConfiguration.swift in Sources */,
+				3E87C66F2E9D5BE100B4C944 /* AppDependencies.swift in Sources */,
+				3E4E1DEC2E9BE031004B5517 /* LoginResponse.swift in Sources */,
+				3E87C6502E9D237800B4C944 /* LoginRouter.swift in Sources */,
+				3EEC96532E97B2A600381E97 /* CategoriesTypes.swift in Sources */,
+				3EEC96582E97CFD000381E97 /* AppColor+Color.swift in Sources */,
+				3E87C63C2E9CF88B00B4C944 /* api.swift in Sources */,
+				3E87C6442E9D228300B4C944 /* AppRoute.swift in Sources */,
+				3E4E1DD72E9BDF77004B5517 /* DIContainer.swift in Sources */,
+				3E4E1DC32E9BDEED004B5517 /* NetworkAPIError.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E24430E2E814E08000D4582 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EA695642E996123005D7E66 /* LoginMutation.graphql.swift in Sources */,
+				3E4E1DDD2E9BDF87004B5517 /* DISetup.swift in Sources */,
+				3E87C6052E9C039200B4C944 /* ConvertorTests.swift in Sources */,
+				3E87C6332E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift in Sources */,
+				3EA695652E996123005D7E66 /* Query.graphql.swift in Sources */,
+				3E4E1DE62E9BDFE9004B5517 /* Login.swift in Sources */,
+				3E87C64C2E9D232A00B4C944 /* NavigationItem.swift in Sources */,
+				3E4E1DC82E9BDEFD004B5517 /* NetworkAPIConfiguration.swift in Sources */,
+				3EA695662E996123005D7E66 /* SchemaMetadata.graphql.swift in Sources */,
+				3EA695672E996123005D7E66 /* LoginResponse.graphql.swift in Sources */,
+				3E87C6132E9C061500B4C944 /* Scope.swift in Sources */,
+				3E87C6462E9D22EE00B4C944 /* MainCoordinator.swift in Sources */,
+				3E4E1DCE2E9BDF4E004B5517 /* GraphQLService.swift in Sources */,
+				3EA695682E996123005D7E66 /* GetLoggedUserQuery.graphql.swift in Sources */,
+				3E4E1DEF2E9BE081004B5517 /* GetLoggedUserResponse.swift in Sources */,
+				3E87C60F2E9C051000B4C944 /* ApolloNetwork.swift in Sources */,
+				3E87C6512E9D237800B4C944 /* LoginRouter.swift in Sources */,
+				3E4E1DE22E9BDFD0004B5517 /* GetLoggedUser.swift in Sources */,
+				3EA695692E996123005D7E66 /* ID.swift in Sources */,
+				3E87C6222E9C106800B4C944 /* GraphQLParsedError.swift in Sources */,
+				3E87C62D2E9CF53900B4C944 /* GraphQLFetching.swift in Sources */,
+				3E4E1DFC2E9BE3D0004B5517 /* GraphQLRepository.swift in Sources */,
+				3E87C62A2E9CF38100B4C944 /* GraphQLWrapper.swift in Sources */,
+				3E87C6632E9D2C8700B4C944 /* RootView.swift in Sources */,
+				3EA6956A2E996123005D7E66 /* LoggedUserResponse.graphql.swift in Sources */,
+				3EA6956B2E996123005D7E66 /* RegisterResponse.graphql.swift in Sources */,
+				3E4E1DEA2E9BE031004B5517 /* LoginResponse.swift in Sources */,
+				3E87C6372E9CF77000B4C944 /* User.swift in Sources */,
+				3EA6956C2E996123005D7E66 /* Mutation.graphql.swift in Sources */,
+				3E4E1DD82E9BDF77004B5517 /* DIContainer.swift in Sources */,
+				3E87C6542E9D238300B4C944 /* MainRouter.swift in Sources */,
+				3EA6956D2E996123005D7E66 /* UserDto.graphql.swift in Sources */,
+				3E4E1DCA2E9BDF1D004B5517 /* GraphQLEndpoint.swift in Sources */,
+				3EA6956E2E996123005D7E66 /* SchemaConfiguration.swift in Sources */,
+				3E4E1DBE2E9BDEDE004B5517 /* HTTPHeader.swift in Sources */,
+				3E4E1DF92E9BE270004B5517 /* HTTPMethod.swift in Sources */,
+				3E87C6612E9D23F000B4C944 /* MainCoordinating.swift in Sources */,
+				3E87C66D2E9D5BE100B4C944 /* AppDependencies.swift in Sources */,
+				3EA6956F2E996123005D7E66 /* AppSchema.graphql.swift in Sources */,
+				3E87C61B2E9C06EE00B4C944 /* DIContainerError.swift in Sources */,
+				3E87C6432E9D228300B4C944 /* AppRoute.swift in Sources */,
+				3E4E1DC42E9BDEED004B5517 /* NetworkAPIError.swift in Sources */,
+				3EA695702E996123005D7E66 /* RegisterMutation.graphql.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E2443182E814E08000D4582 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EA695712E996123005D7E66 /* LoginMutation.graphql.swift in Sources */,
+				3E87C64D2E9D232A00B4C944 /* NavigationItem.swift in Sources */,
+				3EA695722E996123005D7E66 /* Query.graphql.swift in Sources */,
+				3E4E1DC62E9BDEFD004B5517 /* NetworkAPIConfiguration.swift in Sources */,
+				3E4E1DCF2E9BDF4E004B5517 /* GraphQLService.swift in Sources */,
+				3E87C65F2E9D23F000B4C944 /* MainCoordinating.swift in Sources */,
+				3E87C6122E9C061500B4C944 /* Scope.swift in Sources */,
+				3EA695732E996123005D7E66 /* SchemaMetadata.graphql.swift in Sources */,
+				3EA695742E996123005D7E66 /* LoginResponse.graphql.swift in Sources */,
+				3E4E1DC02E9BDEDE004B5517 /* HTTPHeader.swift in Sources */,
+				3E4E1DD92E9BDF77004B5517 /* DIContainer.swift in Sources */,
+				3E4E1DE32E9BDFD0004B5517 /* GetLoggedUser.swift in Sources */,
+				3E87C66E2E9D5BE100B4C944 /* AppDependencies.swift in Sources */,
+				3E87C60D2E9C051000B4C944 /* ApolloNetwork.swift in Sources */,
+				3E87C6422E9D228300B4C944 /* AppRoute.swift in Sources */,
+				3E87C62F2E9CF53900B4C944 /* GraphQLFetching.swift in Sources */,
+				3E87C61A2E9C06EE00B4C944 /* DIContainerError.swift in Sources */,
+				3E87C6642E9D2C8700B4C944 /* RootView.swift in Sources */,
+				3E4E1DCC2E9BDF1D004B5517 /* GraphQLEndpoint.swift in Sources */,
+				3E87C6092E9C039400B4C944 /* ConvertorUITests.swift in Sources */,
+				3E87C60A2E9C039400B4C944 /* ConvertorUITestsLaunchTests.swift in Sources */,
+				3E87C6312E9CF54400B4C944 /* GraphQLRepositoryProtocol.swift in Sources */,
+				3E87C6382E9CF77000B4C944 /* User.swift in Sources */,
+				3EA695752E996123005D7E66 /* GetLoggedUserQuery.graphql.swift in Sources */,
+				3EA695762E996123005D7E66 /* ID.swift in Sources */,
+				3EA695772E996123005D7E66 /* LoggedUserResponse.graphql.swift in Sources */,
+				3E87C6532E9D238300B4C944 /* MainRouter.swift in Sources */,
+				3EA695782E996123005D7E66 /* RegisterResponse.graphql.swift in Sources */,
+				3E4E1DEB2E9BE031004B5517 /* LoginResponse.swift in Sources */,
+				3E87C64F2E9D237800B4C944 /* LoginRouter.swift in Sources */,
+				3EA695792E996123005D7E66 /* Mutation.graphql.swift in Sources */,
+				3E4E1DF82E9BE270004B5517 /* HTTPMethod.swift in Sources */,
+				3E4E1DDB2E9BDF87004B5517 /* DISetup.swift in Sources */,
+				3EA6957A2E996123005D7E66 /* UserDto.graphql.swift in Sources */,
+				3E4E1DE52E9BDFE9004B5517 /* Login.swift in Sources */,
+				3EA6957B2E996123005D7E66 /* SchemaConfiguration.swift in Sources */,
+				3E4E1DF02E9BE081004B5517 /* GetLoggedUserResponse.swift in Sources */,
+				3E87C6472E9D22EE00B4C944 /* MainCoordinator.swift in Sources */,
+				3E4E1DC22E9BDEED004B5517 /* NetworkAPIError.swift in Sources */,
+				3E4E1DFD2E9BE3D0004B5517 /* GraphQLRepository.swift in Sources */,
+				3E87C6282E9CF38100B4C944 /* GraphQLWrapper.swift in Sources */,
+				3E87C6232E9C106800B4C944 /* GraphQLParsedError.swift in Sources */,
+				3EA6957C2E996123005D7E66 /* AppSchema.graphql.swift in Sources */,
+				3EA6957D2E996123005D7E66 /* RegisterMutation.graphql.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3E2443142E814E08000D4582 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E2443042E814E07000D4582 /* Convertor */;
+			targetProxy = 3E2443132E814E08000D4582 /* PBXContainerItemProxy */;
+		};
+		3E24431E2E814E08000D4582 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E2443042E814E07000D4582 /* Convertor */;
+			targetProxy = 3E24431D2E814E08000D4582 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		3EEC96682E97D29100381E97 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3EEC96672E97D29100381E97 /* en */,
+				3EEC966A2E97D2EA00381E97 /* nl */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3E2443242E814E08000D4582 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		3E2443252E814E08000D4582 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3E2443272E814E08000D4582 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Convertor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3E2443282E814E08000D4582 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Convertor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3E24432A2E814E08000D4582 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ConvertorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Convertor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Convertor";
+			};
+			name = Debug;
+		};
+		3E24432B2E814E08000D4582 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ConvertorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Convertor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Convertor";
+			};
+			name = Release;
+		};
+		3E24432D2E814E08000D4582 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ConvertorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Convertor;
+			};
+			name = Debug;
+		};
+		3E24432E2E814E08000D4582 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A6WZ8YTJ2Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ConvertorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Convertor;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E2443002E814E07000D4582 /* Build configuration list for PBXProject "Convertor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E2443242E814E08000D4582 /* Debug */,
+				3E2443252E814E08000D4582 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E2443262E814E08000D4582 /* Build configuration list for PBXNativeTarget "Convertor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E2443272E814E08000D4582 /* Debug */,
+				3E2443282E814E08000D4582 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E2443292E814E08000D4582 /* Build configuration list for PBXNativeTarget "ConvertorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E24432A2E814E08000D4582 /* Debug */,
+				3E24432B2E814E08000D4582 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E24432C2E814E08000D4582 /* Build configuration list for PBXNativeTarget "ConvertorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E24432D2E814E08000D4582 /* Debug */,
+				3E24432E2E814E08000D4582 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apollographql/apollo-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3E9ABE912E9919C900184D3D /* Apollo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */;
+			productName = Apollo;
+		};
+		3E9ABE932E9919C900184D3D /* Apollo-Dynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */;
+			productName = "Apollo-Dynamic";
+		};
+		3E9ABE962E9919C900184D3D /* ApolloAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */;
+			productName = ApolloAPI;
+		};
+		3E9ABE982E9919C900184D3D /* ApolloSQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */;
+			productName = ApolloSQLite;
+		};
+		3E9ABE9A2E9919C900184D3D /* ApolloTestSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */;
+			productName = ApolloTestSupport;
+		};
+		3E9ABE9C2E9919C900184D3D /* ApolloWebSocket */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EEC96762E99122500381E97 /* XCRemoteSwiftPackageReference "apollo-ios" */;
+			productName = ApolloWebSocket;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3E2442FD2E814E07000D4582 /* Project object */;
+}

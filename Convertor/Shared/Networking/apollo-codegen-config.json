@@ -1,0 +1,40 @@
+{
+  "schemaNamespace" : "AppSchema",
+  "input" : {
+    "operationSearchPaths" : [
+      "GraphQL/Operations/**/*.graphql"
+    ],
+    "schemaSearchPaths" : [
+      "GraphQL/Schema/**/*.graphqls"
+    ]
+  },
+  "output" : {
+    "testMocks" : {
+      "none" : {}
+    },
+    "schemaTypes" : {
+      "path" : "./AppSchema",
+      "moduleType" : {
+        "embeddedInTarget" : {
+          "name" : "Convertor"
+        }
+      }
+    },
+    "operations" : {
+      "inSchemaModule" : {}
+    }
+  },
+  "schemaDownload": {
+    "downloadMethod": {
+      "introspection": {
+        "endpointURL": "https://api.reveleat.com/graphql",
+        "httpMethod": {
+          "POST": {}
+        },
+        "outputFormat": "SDL",
+        "includeDeprecatedInputValues": true
+      }
+    },
+    "outputPath": "GraphQL/Schema/schema.graphqls"
+  }
+}

@@ -1,0 +1,20 @@
+/* 
+  Localizable.strings
+  Convertor
+
+  Created by Mahyar on 09/10/2025.
+  
+*/
+
+// CategoriesPage
+"categories.title" = "Omzetter";
+"categories.currency" = "Valuta";
+"categories.length" = "Lengte";
+"categories.weight" = "Gewicht";
+"categories.temperature" = "Temperatuur";
+"categories.time" = "Tijd";
+
+// Network
+"network.invalidURL" = "Ongeldige URL";
+"network.decodingFailed" = "Kan reactie niet decoderen.";
+"network.badResponse" = "Ongeldige reactie of fout van de server.";

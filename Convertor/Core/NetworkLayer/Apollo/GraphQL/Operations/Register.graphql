@@ -1,0 +1,15 @@
+
+
+
+mutation Register($name: String!, $password: String!, $mobile: String!) {
+  signup(name: $name, password: $password, mobile: $mobile) {
+    accessToken
+    refreshToken
+    user {
+      id
+      name
+      mobile
+      email
+    }
+  }
+}

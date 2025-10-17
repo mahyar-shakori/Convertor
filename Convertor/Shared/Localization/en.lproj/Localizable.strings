@@ -1,0 +1,20 @@
+/* 
+  Localizable.strings
+  Convertor
+
+  Created by Mahyar on 09/10/2025.
+  
+*/
+
+// CategoriesPage
+"categories.title" = "Convertor";
+"categories.currency" = "Currency";
+"categories.length" = "Length";
+"categories.weight" = "Weight";
+"categories.temperature" = "Temperature";
+"categories.time" = "Time";
+
+// Network
+"network.invalidURL" = "Invalid URL";
+"network.decodingFailed" = "Failed to decode response";
+"network.badResponse" = "Invalid response or error from the server.";

@@ -1,0 +1,242 @@
+"""
+A directive used by the Apollo iOS client to annotate operations or fragments that should be used exclusively for generating local cache mutations instead of as standard operations.
+"""
+directive @apollo_client_ios_localCacheMutation on QUERY | MUTATION | SUBSCRIPTION | FRAGMENT_DEFINITION
+
+"""
+A directive used by the Apollo iOS code generation engine to generate custom import statements in operation or fragment definition files. An import statement to import a module with the name provided in the `module` argument will be added to the generated definition file.
+"""
+directive @import(
+  """The name of the module to import."""
+  module: String!
+) repeatable on QUERY | MUTATION | SUBSCRIPTION | FRAGMENT_DEFINITION
+
+"""Attach extra information to a given type."""
+directive @typePolicy(
+  """
+  A selection set containing fields used to compute the cache key of an object. Referenced fields must have non-nullable scalar types. Order is important.
+  """
+  keyFields: String!
+) on OBJECT | INTERFACE
+
+"""
+A directive used by Apollo iOS to map query input data to cache keys of objects.
+"""
+directive @fieldPolicy(
+  """The field you are setting the @fieldPolicy for."""
+  forField: String!
+
+  """Set of fields used to compute the cache key."""
+  keyArgs: String!
+) repeatable on OBJECT | INTERFACE
+
+"""
+Directs the executor to defer this fragment when the `if` argument is true or undefined.
+"""
+directive @defer(
+  """Deferred when true or undefined."""
+  if: Boolean
+
+  """Unique name"""
+  label: String
+) on FRAGMENT_SPREAD | INLINE_FRAGMENT
+
+type Address {
+  id: ID!
+  user_id: ID!
+  latitude: Float!
+  longitude: Float!
+  address: String!
+  zip: String
+  created_at: DateTime!
+  updated_at: DateTime!
+}
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+type User {
+  id: ID!
+  name: String!
+  password: String!
+  phone_number: String!
+  email: String
+  mobile: String
+  photo_uri: String
+  chef_address_id: Int
+  chefAddress: Address
+  created_at: DateTime!
+  updated_at: DateTime!
+}
+
+type UserDto {
+  id: ID!
+  name: String!
+  phone_number: String!
+  email: String
+  mobile: String
+  photo_uri: String
+  chef_address_id: Float
+  created_at: DateTime!
+  updated_at: DateTime!
+}
+
+type LoginResponse {
+  accessToken: String!
+  refreshToken: String!
+  user: UserDto!
+}
+
+type RegisterResponse {
+  accessToken: String!
+  refreshToken: String!
+  user: UserDto!
+}
+
+type LoggedUserResponse {
+  user: UserDto!
+}
+
+type Meal {
+  id: ID!
+  user_id: ID!
+  user: User!
+  name: String!
+  photo_uri: String!
+  created_at: DateTime!
+  updated_at: DateTime!
+}
+
+type Order {
+  id: ID!
+  user_id: ID!
+  offer_id: ID!
+  address_id: ID!
+  order_code: String!
+  status: String!
+  cost: Float!
+  bank: String!
+  payment_reference: String!
+  quantity: Float!
+  created_at: DateTime!
+  updated_at: DateTime!
+}
+
+type OffersDto {
+  id: String!
+  orderOpenAt: DateTime!
+  orderCloseAt: DateTime!
+  deliveryStartAt: DateTime!
+  deliveryCompleteAt: DateTime!
+  servings: Float!
+  availableServings: Float!
+  price: Float!
+  meal: Meal!
+  address: Address!
+  orderCount: Int
+}
+
+type OrderDto {
+  id: ID!
+  user_id: ID!
+  user: User!
+  offer_id: ID!
+  offer: OffersDto!
+  address_id: ID!
+  address: Address!
+  order_code: String!
+  status: String!
+  cost: Float!
+  bank: String
+  payment_reference: String
+  created_at: DateTime!
+  updated_at: DateTime!
+}
+
+type Query {
+  getLoggedUser: LoggedUserResponse!
+  getChefOrders: [OrderDto!]!
+  getUserOrders: [OrderDto!]!
+  getOrderById(id: String!): OrderDto!
+  getAllOffers(latitude: Float!, longitude: Float!, date: String!): [OffersDto!]!
+  getOffer(id: Float!): OffersDto!
+  getOffersByIds(ids: [String!]!): [OffersDto!]!
+  getMyOffers: [OffersDto!]!
+  getMeals(user_id: Float!): [Meal!]!
+  getMeal(id: Float!): Meal!
+  addresses: [Address!]!
+  address(id: Int!): Address
+}
+
+type Mutation {
+  login(mobile: String!, password: String!): LoginResponse!
+  signup(name: String!, password: String!, mobile: String!): RegisterResponse!
+  createOrder(input: CreateOrderInput!): Order!
+  completeOrder(id: String!): Order!
+  createOffer(input: CreateOfferInput!): OffersDto!
+  updateOffer(id: Float!, input: UpdateOfferInput!): OffersDto!
+  deleteOffer(id: Float!): Boolean!
+  createMeal(input: CreateMealDto!): Meal!
+  updateMeal(id: Float!, input: UpdateMealDto!): Meal!
+  deleteMeal(id: Float!): Boolean!
+  createAddress(input: CreateAddressInput!): Address!
+}
+
+input CreateOrderInput {
+  offer_id: String!
+  address_id: String
+  latitude: Float
+  longitude: Float
+  address: String
+  quantity: Int!
+  cost: Float!
+  bank: String
+  payment_reference: String
+}
+
+input CreateOfferInput {
+  offerName: String!
+  offerImage: String!
+  orderOpenAt: DateTime!
+  orderCloseAt: DateTime!
+  deliveryStartAt: DateTime!
+  deliveryCompleteAt: DateTime!
+  servings: Float!
+  availableServings: Float!
+  price: Float!
+  latitude: Float
+  longitude: Float
+  address: String
+  zip: String
+}
+
+input UpdateOfferInput {
+  meal_id: Float
+  address_id: Float
+  order_open_at: DateTime
+  delivery_start_at: DateTime
+  delivery_complete_at: DateTime
+  servings: Float
+  available_servings: Float
+  price: Float
+}
+
+input CreateMealDto {
+  name: String!
+  photo_uri: String!
+}
+
+input UpdateMealDto {
+  name: String
+  photo_uri: String
+}
+
+input CreateAddressInput {
+  user_id: String!
+  latitude: Float!
+  longitude: Float!
+  address: String!
+  zip: String
+}

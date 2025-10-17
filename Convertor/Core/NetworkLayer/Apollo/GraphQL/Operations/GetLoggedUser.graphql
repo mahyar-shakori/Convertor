@@ -1,0 +1,14 @@
+
+
+
+query GetLoggedUser {
+  getLoggedUser {
+    user {
+      id
+      name
+      mobile
+      email
+      photo_uri
+    }
+  }
+}
